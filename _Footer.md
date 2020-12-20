@@ -1,4 +1,4 @@
-#EX2 in OOP course.
+#E X2 in OOP course.
 Ariel University.
 
 in the following picture you can see window that show the code in graphic way. the window represent the Pokemon game, such that all the circle in green and yellow represent all the Pokemons, and the red circle represent all the agents. on the upper left side you can see information on the agents, and on the right side you can see the time that left until the game is over.
