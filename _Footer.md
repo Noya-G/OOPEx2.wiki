@@ -3,7 +3,7 @@ Ariel University.
 
 in the following picture you can see window that show the code in graphic way. the window represent the Pokemon game, such that all the circle in green and yellow represent all the Pokemons, and the red circle represent all the agents. on the upper left side you can see information on the agents, and on the right side you can see the time that left until the game is over.
 
-https://github.com/Noya-G/OOPEx2/blob/main/Screen%20Shot%202020-12-20%20at%2018.23.22.png
+Screen Shot 2020-12-20 at 18.23.22.png
 
 ###  score you can get in the game by using this code:
 
