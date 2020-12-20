@@ -1,1 +1,0 @@
-![graph](https://drive.google.com/file/d/13guQwt_aLZOuhDN1Fw2Oxg6HpkHQIXYz/view?usp=sharing)
